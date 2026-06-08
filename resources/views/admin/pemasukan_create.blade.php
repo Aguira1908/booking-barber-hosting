@@ -24,7 +24,7 @@
 
             <div class="flex gap-2">
                 <button type="submit" class="w-full bg-green-600 text-white font-bold py-2 rounded-lg hover:bg-green-700">Simpan</button>
-                <a href="{{ route('dashboard') }}" class="w-full bg-gray-500 text-white text-center font-bold py-2 rounded-lg hover:bg-gray-600">Batal</a>
+                <a href="{{ route('admin.dashboard') }}" class="w-full bg-gray-500 text-white text-center font-bold py-2 rounded-lg hover:bg-gray-600">Batal</a>
             </div>
         </form>
     </div>
